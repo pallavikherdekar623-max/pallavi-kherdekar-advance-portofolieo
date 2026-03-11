@@ -21,7 +21,7 @@ const hobbies = [
   { name: "Gaming", icon: Gamepad2, color: "text-primary" },
   { name: "Photography", icon: Camera, color: "text-secondary" },
   { name: "Cycling", icon: Bike, color: "text-accent" },
-  { name: "Coffee", icon: Coffee, color: "text-primary" },
+  { name: "Drawing", icon: Palette, color: "text-primary" },
   { name: "Design", icon: Palette, color: "text-secondary" },
 ];
 
