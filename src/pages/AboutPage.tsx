@@ -43,11 +43,11 @@ const AboutPage = () => {
             >
               <div className="w-48 h-48 rounded-2xl glass-card overflow-hidden mb-6 animate-glow">
                 <div className="w-full h-full bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
-                  <span className="text-6xl">👨‍💻</span>
+                  <span className="text-6xl">👩‍💻</span>
                 </div>
               </div>
-              <h3 className="text-xl font-bold font-heading">John Doe</h3>
-              <p className="text-muted-foreground text-sm">B.Tech Computer Science</p>
+              <h3 className="text-xl font-bold font-heading">Pallavi Kherdekar</h3>
+              <p className="text-muted-foreground text-sm">BCA Student</p>
             </motion.div>
 
             {/* Bio */}
@@ -59,16 +59,16 @@ const AboutPage = () => {
             >
               <h3 className="text-2xl font-bold font-heading mb-4 gradient-text">Hello there! 👋</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                I'm a college student currently pursuing my degree in Computer Science. I'm passionate about
-                software development, problem-solving, and creating applications that make a difference.
+                I'm Pallavi Kherdekar, a dedicated BCA student with a strong passion for technology and software development.
+                I enjoy solving real-world problems through code and am always eager to learn something new every day.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                My journey into tech started with curiosity about how websites work, and it has since evolved
-                into a deep love for programming, algorithms, and building full-stack applications.
+                My tech journey began with simple curiosity about how apps and websites work, and it quickly grew into
+                a deep love for programming, web development, and building creative digital solutions.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                When I'm not coding, you can find me reading tech blogs, participating in hackathons,
-                or exploring new tools and frameworks to add to my developer toolkit.
+                When I'm not coding, you'll find me exploring new frameworks, reading tech blogs, working on personal projects,
+                or brainstorming ideas for my next big build. I believe in continuous learning and making an impact through technology.
               </p>
             </motion.div>
           </div>

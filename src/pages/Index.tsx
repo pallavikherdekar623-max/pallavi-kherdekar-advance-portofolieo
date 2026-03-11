@@ -24,7 +24,7 @@ const HomePage = () => {
             transition={{ delay: 0.4, duration: 0.6 }}
             className="text-5xl sm:text-6xl md:text-8xl font-bold mb-6 font-heading"
           >
-            <span className="gradient-text">John Doe</span>
+            <span className="gradient-text">Pallavi Kherdekar</span>
           </motion.h1>
 
           <motion.p
@@ -33,7 +33,7 @@ const HomePage = () => {
             transition={{ delay: 0.6, duration: 0.5 }}
             className="text-xl md:text-2xl text-muted-foreground mb-4"
           >
-            College Student | Aspiring Developer
+            BCA Student | Aspiring Developer
           </motion.p>
 
           <motion.p
@@ -42,8 +42,8 @@ const HomePage = () => {
             transition={{ delay: 0.7, duration: 0.5 }}
             className="text-muted-foreground max-w-xl mx-auto mb-10 leading-relaxed"
           >
-            Passionate about building digital experiences, solving problems through code,
-            and exploring the frontiers of technology.
+            Hi, I'm Pallavi! A passionate BCA student who loves turning ideas into reality through code.
+            I thrive on learning new technologies, building creative projects, and growing every day as a developer.
           </motion.p>
 
           <motion.div
