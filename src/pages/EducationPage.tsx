@@ -21,7 +21,7 @@ const timeline = [
     icon: Award,
   },
   {
-    year: "2020",
+    year: "Completed",
     title: "Secondary School (10th Grade)",
     institution: "ABC School",
     description: "Completed secondary education with distinction, discovering a passion for mathematics and programming.",

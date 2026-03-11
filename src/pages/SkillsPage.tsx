@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Database, Globe, Terminal, Palette, Smartphone, BookOpen, Music, Gamepad2, Camera, Bike, Coffee } from "lucide-react";
+import { Code2, Database, Globe, Terminal, Palette, Smartphone, BookOpen, Music, Gamepad2, Camera, Bike, Pencil } from "lucide-react";
 import PageTransition from "@/components/PageTransition";
 import SectionHeading from "@/components/SectionHeading";
 

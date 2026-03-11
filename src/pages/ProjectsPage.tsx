@@ -34,12 +34,6 @@ const projects = [
     tags: ["React", "Firebase", "WebSocket"],
     gradient: "from-secondary/20 to-primary/20",
   },
-  {
-    title: "Algorithm Visualizer",
-    description: "An interactive tool to visualize sorting and pathfinding algorithms with step-by-step animation controls.",
-    tags: ["C++", "React", "Canvas"],
-    gradient: "from-accent/20 to-secondary/20",
-  },
 ];
 
 const ProjectsPage = () => {
