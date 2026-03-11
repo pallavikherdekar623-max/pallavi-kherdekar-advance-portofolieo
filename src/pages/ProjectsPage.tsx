@@ -17,15 +17,15 @@ const projects = [
     gradient: "from-secondary/20 to-accent/20",
   },
   {
-    title: "Weather Dashboard",
-    description: "A weather forecasting application that displays real-time weather data with beautiful visualizations and charts.",
-    tags: ["JavaScript", "API", "CSS"],
+    title: "AI Agro",
+    description: "An AI-powered agricultural application that helps farmers with crop monitoring, disease detection, and smart farming recommendations.",
+    tags: ["Python", "AI/ML", "React"],
     gradient: "from-accent/20 to-primary/20",
   },
   {
-    title: "E-Commerce Prototype",
-    description: "A front-end prototype for an online store with product listings, cart functionality, and responsive design.",
-    tags: ["HTML", "CSS", "JavaScript"],
+    title: "AI Security Robot",
+    description: "An intelligent security robot system using AI for real-time surveillance, threat detection, and automated alert mechanisms.",
+    tags: ["Python", "IoT", "AI/ML"],
     gradient: "from-primary/20 to-accent/20",
   },
   {
@@ -33,12 +33,6 @@ const projects = [
     description: "A real-time messaging app with user authentication, group chats, and message encryption.",
     tags: ["React", "Firebase", "WebSocket"],
     gradient: "from-secondary/20 to-primary/20",
-  },
-  {
-    title: "Algorithm Visualizer",
-    description: "An interactive tool to visualize sorting and pathfinding algorithms with step-by-step animation controls.",
-    tags: ["C++", "React", "Canvas"],
-    gradient: "from-accent/20 to-secondary/20",
   },
 ];
 

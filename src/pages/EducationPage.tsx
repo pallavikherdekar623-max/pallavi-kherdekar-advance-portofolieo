@@ -5,27 +5,27 @@ import SectionHeading from "@/components/SectionHeading";
 
 const timeline = [
   {
-    year: "2022 – Present",
+    year: "Present",
     title: "Bachelor of Computer Application (BCA)",
-    institution: "University of Pune",
+    institution: "University of Amravati",
     description: "Currently pursuing BCA with a focus on software development, web technologies, and programming. Building strong foundations in databases, networking, and application development.",
     achievements: ["Active Learner", "Project-Based Learning"],
     icon: GraduationCap,
   },
   {
-    year: "2020 – 2022",
+    year: "Completed",
     title: "Higher Secondary (12th Grade)",
     institution: "ABC Senior Secondary School",
     description: "Completed senior secondary education with a focus on Commerce and Computer Science.",
-    achievements: ["Score: 92%", "Computer Science Enthusiast"],
+    achievements: ["Computer Science Enthusiast"],
     icon: Award,
   },
   {
-    year: "2020",
+    year: "Completed",
     title: "Secondary School (10th Grade)",
     institution: "ABC School",
     description: "Completed secondary education with distinction, discovering a passion for mathematics and programming.",
-    achievements: ["Score: 95%", "Best Student Award"],
+    achievements: ["Best Student Award"],
     icon: Calendar,
   },
 ];

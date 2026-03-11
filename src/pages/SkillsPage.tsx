@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Database, Globe, Terminal, Palette, Smartphone, BookOpen, Music, Gamepad2, Camera, Bike, Coffee } from "lucide-react";
+import { Code2, Database, Globe, Terminal, Palette, Smartphone, BookOpen, Music, Gamepad2, Camera, Bike, Pencil } from "lucide-react";
 import PageTransition from "@/components/PageTransition";
 import SectionHeading from "@/components/SectionHeading";
 
@@ -21,7 +21,7 @@ const hobbies = [
   { name: "Gaming", icon: Gamepad2, color: "text-primary" },
   { name: "Photography", icon: Camera, color: "text-secondary" },
   { name: "Cycling", icon: Bike, color: "text-accent" },
-  { name: "Coffee", icon: Coffee, color: "text-primary" },
+  { name: "Drawing", icon: Pencil, color: "text-primary" },
   { name: "Design", icon: Palette, color: "text-secondary" },
 ];
 
