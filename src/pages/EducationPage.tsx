@@ -13,7 +13,7 @@ const timeline = [
     icon: GraduationCap,
   },
   {
-    year: "2020 – 2022",
+    year: "Completed",
     title: "Higher Secondary (12th Grade)",
     institution: "ABC Senior Secondary School",
     description: "Completed senior secondary education with a focus on Commerce and Computer Science.",
