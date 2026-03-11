@@ -7,7 +7,7 @@ const timeline = [
   {
     year: "2022 – Present",
     title: "Bachelor of Computer Application (BCA)",
-    institution: "University of Pune",
+    institution: "University of Amravati",
     description: "Currently pursuing BCA with a focus on software development, web technologies, and programming. Building strong foundations in databases, networking, and application development.",
     achievements: ["Active Learner", "Project-Based Learning"],
     icon: GraduationCap,
