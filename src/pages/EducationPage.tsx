@@ -17,7 +17,7 @@ const timeline = [
     title: "Higher Secondary (12th Grade)",
     institution: "ABC Senior Secondary School",
     description: "Completed senior secondary education with a focus on Commerce and Computer Science.",
-    achievements: ["Score: 92%", "Computer Science Enthusiast"],
+    achievements: ["Computer Science Enthusiast"],
     icon: Award,
   },
   {
