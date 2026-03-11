@@ -25,7 +25,7 @@ const timeline = [
     title: "Secondary School (10th Grade)",
     institution: "ABC School",
     description: "Completed secondary education with distinction, discovering a passion for mathematics and programming.",
-    achievements: ["Score: 95%", "Best Student Award"],
+    achievements: ["Best Student Award"],
     icon: Calendar,
   },
 ];
