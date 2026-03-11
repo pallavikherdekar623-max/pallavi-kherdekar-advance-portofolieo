@@ -6,18 +6,18 @@ import SectionHeading from "@/components/SectionHeading";
 const timeline = [
   {
     year: "2022 – Present",
-    title: "B.Tech in Computer Science",
-    institution: "XYZ University",
-    description: "Currently pursuing a bachelor's degree in Computer Science & Engineering with a focus on software development and data structures.",
-    achievements: ["Dean's List – 3 Semesters", "GPA: 8.5/10"],
+    title: "Bachelor of Computer Application (BCA)",
+    institution: "University of Pune",
+    description: "Currently pursuing BCA with a focus on software development, web technologies, and programming. Building strong foundations in databases, networking, and application development.",
+    achievements: ["Active Learner", "Project-Based Learning"],
     icon: GraduationCap,
   },
   {
     year: "2020 – 2022",
     title: "Higher Secondary (12th Grade)",
     institution: "ABC Senior Secondary School",
-    description: "Completed senior secondary education with a major in Science (PCM) and Computer Science.",
-    achievements: ["Score: 92%", "Science Olympiad Winner"],
+    description: "Completed senior secondary education with a focus on Commerce and Computer Science.",
+    achievements: ["Score: 92%", "Computer Science Enthusiast"],
     icon: Award,
   },
   {
