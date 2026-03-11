@@ -6,9 +6,9 @@ import PageTransition from "@/components/PageTransition";
 import SectionHeading from "@/components/SectionHeading";
 
 const contactInfo = [
-  { icon: Mail, label: "Email", value: "john.doe@email.com", href: "mailto:john.doe@email.com" },
-  { icon: Phone, label: "Phone", value: "+1 234 567 890", href: "tel:+1234567890" },
-  { icon: MapPin, label: "Location", value: "New York, USA", href: "#" },
+  { icon: Mail, label: "Email", value: "shivdaskherdekar623@gmail.com", href: "mailto:shivdaskherdekar623@gmail.com" },
+  { icon: Phone, label: "Phone", value: "+91 9922286833", href: "tel:+919922286833" },
+  { icon: MapPin, label: "Location", value: "India", href: "#" },
 ];
 
 const socials = [
