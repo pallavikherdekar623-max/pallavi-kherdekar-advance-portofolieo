@@ -6,11 +6,6 @@ import { AnimatePresence } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import AnimatedBackground from "@/components/AnimatedBackground";
 import Index from "./pages/Index.tsx";
-import AboutPage from "./pages/AboutPage.tsx";
-import SkillsPage from "./pages/SkillsPage.tsx";
-import ProjectsPage from "./pages/ProjectsPage.tsx";
-import EducationPage from "./pages/EducationPage.tsx";
-import ContactPage from "./pages/ContactPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -25,11 +20,6 @@ const App = () => (
         <AnimatePresence mode="wait">
           <Routes>
             <Route path="/" element={<Index />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/skills" element={<SkillsPage />} />
-            <Route path="/projects" element={<ProjectsPage />} />
-            <Route path="/education" element={<EducationPage />} />
-            <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AnimatePresence>
